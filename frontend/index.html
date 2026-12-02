@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Empties Management System</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%231c1d1f%22/%3E%3Crect x=%2210%22 y=%2210%22 width=%2212%22 height=%2212%22 rx=%223%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222.5%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Login screen -->
+<section id="login">
+  <div class="login-card">
+    <div class="brand"><div class="mark"><span></span></div><div><b>Empties Management</b><small>Jaipur Plant</small></div></div>
+    <h1>Sign in</h1>
+    <div class="field"><label>User ID</label><input class="input" id="lu" autocomplete="username"></div>
+    <div class="field"><label>Password</label><input class="input" id="lp" type="password" autocomplete="current-password"></div>
+    <button class="btn primary full" type="button" id="lgo">Sign in</button>
+    <div class="err" id="lerr"></div>
+  </div>
+</section>
+
+<!-- App (shown after login) -->
+<div id="app" class="hidden">
+  <aside>
+    <div class="brand"><div class="mark"><span></span></div><div><b>Empties</b><small>Jaipur Plant</small></div></div>
+    <nav id="nav"></nav>
+    <div class="me"><div class="avatar" id="meAv"></div><div class="me-txt"><b id="meName"></b><small id="meRole"></small></div><button class="btn ghost sm" id="mePw" title="Change password" aria-label="Change password"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg></button><button class="btn ghost sm" id="logout" title="Sign out">↩</button></div>
+  </aside>
+  <main id="view"></main>
+</div>
+
+<div id="modalRoot"></div>
+<div class="toast" id="toast"></div>
+<div id="printArea"></div>
+
+<script src="js/lib/jsQR.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
